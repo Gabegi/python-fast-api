@@ -14,13 +14,6 @@ dev = [
     "ruff>=0.17.7",
 ]
 
-[build-system]
-requires = ["uv_build>=0.13.17,<0.14"]
-build-backend = "uv_build"
-
-[tool.uv.build-backend]
-module-name = "app"
-
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "--import-mode=importlib"
